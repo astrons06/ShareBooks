@@ -12,7 +12,7 @@ export function Footer() {
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
               <BookOpen className="h-4 w-4 text-primary-foreground" />
             </div>
-            <span className="font-semibold text-foreground">각자</span>
+            <span className="font-semibold text-foreground">ShareBooks</span>
           </Link>
           <nav className="flex items-center gap-6 text-sm text-muted-foreground">
             <Link href="/about" className="hover:text-foreground transition-colors">
@@ -31,7 +31,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 border-t border-border pt-8 text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} 각자. 모든 권리 보유.
+          © {new Date().getFullYear()} ShareBooks. 모든 권리 보유.
         </div>
       </div>
     </footer>
